@@ -35,7 +35,8 @@
          properties in java
 
 
-
+<hr>
+<hr>
 #Week 5
 ##Monday June 27th, 2022
 
