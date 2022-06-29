@@ -41,16 +41,16 @@
 <h4>Week 5</h4>
 ##Monday June 27th, 2022
 
-Worked on Yesterday:
+* Worked on Yesterday:
 
 Setting up my java layers and the different requests.
 Start the front end to have a login. -Get the login to work.
 
-Working on Today:
-Setting up the java side.
+* Working on Today:
+    1. Setting up the java side.
 
 
-Roadblocks:
+* Roadblocks:
 -Getting file converted into attachment.
 
 
