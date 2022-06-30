@@ -1,6 +1,6 @@
 # Week 4
 
-##Thursday June 23rd, 2022
+## Thursday June 23rd, 2022
 * Worked on Yesterday
      1. Re-read project notes and tasks
      2. Sorted out what I wanted DB tables to look like.
@@ -19,7 +19,7 @@
 
 
 
-##Friday June 24th, 2022
+## Friday June 24th, 2022
 * Worked on Yesterday
      1. setup the database
      2. created layers (need to enter the rest of it.)
@@ -42,7 +42,7 @@
 
 
 
-##Monday June 27th, 2022
+## Monday June 27th, 2022
 
 * Worked on Yesterday:
 
