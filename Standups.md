@@ -59,15 +59,13 @@ Start the front end to have a login. -Get the login to work.
 
 
 *********************************************************************************************************
-##Tuesday June 28th, 2022
+## Tuesday June 28th, 2022
 
 Worked on Yesterday
 <ul> 
 <li>set up request cont,serv,dao</li>
 <li>setup html page for new request</li>
 <li>worked on the darn picture again</li>
-<li></li>
-<li></li>
 </ul>
 
 Working on Today
@@ -75,8 +73,6 @@ Working on Today
 <li>setting up the dao layer for req</li>
 <li>finishing req html</li>
 <li>handling the balances</li>
-<li></li>
-<li></li>
 </ul>
 
 
@@ -95,7 +91,7 @@ Roadblocks
 ***********************************************************************************************************************
 
 
-##Wednesday June 29th, 2022
+## Wednesday June 29th, 2022
 
 Worked on Yesterday
 <ul> 
@@ -134,14 +130,12 @@ Roadblocks
 ***********************************************************************************************************************
 
 
-##Thursday June 30th, 2022
+## Thursday June 30th, 2022
 
 Worked on Yesterday
 <ul> 
 <li>Getting all requests into table.</li>
 <li>Getting other things planned and ready.</li>
-<li></li>
-<li></li>
 </ul>
 
 Working on Today
@@ -149,10 +143,6 @@ Working on Today
 <li>Finishing up all DAO statements and things</li>
 <li>complete updating requests</li>
 <li>Start on tests</li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
 </ul>
 
 
