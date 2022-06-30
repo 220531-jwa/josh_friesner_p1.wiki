@@ -127,3 +127,39 @@ Roadblocks
 <li></li>
 <li></li>
 </ul>
+
+
+
+
+***********************************************************************************************************************
+
+
+##Thursday June 30th, 2022
+
+Worked on Yesterday
+<ul> 
+<li>Getting all requests into table.</li>
+<li>Getting other things planned and ready.</li>
+<li></li>
+<li></li>
+</ul>
+
+Working on Today
+<ul>
+<li>Finishing up all DAO statements and things</li>
+<li>complete updating requests</li>
+<li>Start on tests</li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+</ul>
+
+
+
+Roadblocks
+
+<ul>
+<li>N/a</li>
+
+</ul>
