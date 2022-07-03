@@ -153,3 +153,31 @@ Roadblocks
 <li>N/a</li>
 
 </ul>
+
+
+***********************************************************************************************************************
+
+
+## Friday July 1st, 2022
+
+Worked on Yesterday
+<ul> 
+<li>Being able to update request on html side.</li>
+<li>Create DAO side of updating reqs.</li>
+</ul>
+
+Working on Today
+<ul>
+<li>complete DAO creation of request and user update for the money part.</li>
+<li>Start on tests</li>
+<li></li>
+</ul>
+
+
+
+Roadblocks
+
+<ul>
+<li>N/a</li>
+
+</ul>
